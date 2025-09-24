@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hoshi’s Online Tutoring</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0; padding: 0;
+      background: #f5faff;
+      color: #333;
+    }
+    header {
+      background: #00b4d8;
+      color: white;
+      padding: 30px 15px;
+      text-align: center;
+    }
+    header h1 { margin: 0; font-size: 2.2em; }
+    header p { margin-top: 8px; font-size: 1.2em; }
+
+    section {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    h2 {
+      color: #0077b6;
+      border-bottom: 2px solid #00b4d8;
+      padding-bottom: 5px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+    }
+    table th, table td {
+      border: 1px solid #ccc;
+      padding: 12px;
+      text-align: center;
+    }
+    .btn {
+      display: inline-block;
+      background: #00b4d8;
+      color: white;
+      padding: 12px 20px;
+      margin: 20px 0;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+    .btn:hover { background: #0096c7; }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #0077b6;
+      color: white;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Hoshi’s Online Tutoring</h1>
+  <p>Expert Classes for Grades 1–9 | CBSE & State Syllabus</p>
+</header>
+
+<section>
+  <h2>About Me</h2>
+  <p>Hello! I’m Hoshi, a passionate Class 10 student and tutor.  
+     I teach all subjects for Classes 1–5 and Math/Science/English/Social for Classes 6–9.
+     My goal is to make learning simple, fun, and effective.</p>
+</section>
+
+<section>
+  <h2>Subjects & Pricing</h2>
+  <table>
+    <tr><th>Class</th><th>Subjects</th><th>Rate (per hour)</th></tr>
+    <tr><td>1 – 5</td><td>All Subjects</td><td>₹200</td></tr>
+    <tr><td>6 – 8</td><td>Math, Science, English, Social</td><td>₹300</td></tr>
+    <tr><td>9</td><td>Math & Science</td><td>₹350 – 400</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2>Book a Free Demo</h2>
+  <p>Click below to schedule your free 15-minute trial class.</p>
+  <a class="btn" href="https://calendly.com/" target="_blank">Book a Demo</a>
+</section>
+
+<section>
+  <h2>Payments</h2>
+  <p>Secure UPI/Wallet/Card payments accepted.</p>
+  <a class="btn" href="https://razorpay.com/payment-link/" target="_blank">Pay Online</a>
+</section>
+
+<section>
+  <h2>Contact</h2>
+  <p>📧 Email: <a href="mailto:yourmail@gmail.com">yourmail@gmail.com</a></p>
+  <p>📱 WhatsApp: <a href="https://wa.me/91XXXXXXXXXX" target="_blank">+91 XXXXX XXXXX</a></p>
+</section>
+
+<footer>
+  &copy; 2025 Hoshi’s Online Tutoring. All rights reserved.
+</footer>
+
+</body>
+</html>
